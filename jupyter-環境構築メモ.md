@@ -17,7 +17,7 @@ $ source ~/.bashrc # 設定反映
 ### minicondaでpython環境構築
 
 ```bash
-$ sudo pyenv install miniconda3-3.18.3
+$ pyenv install miniconda3-3.18.3
 $ pyenv rehash
 $ pyenv global miniconda3-3.18.3
 
